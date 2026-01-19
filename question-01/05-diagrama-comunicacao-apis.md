@@ -52,10 +52,10 @@ graph LR
     CP -->|"Consulta Processos"| RTD
     CP -->|"Consulta Processos"| RCPJ
     
-    style API_Auth fill:#ff9999
-    style Auth fill:#ff9999
-    style API_Relatorios fill:#99ccff
-    style Relatorios fill:#99ccff
+    style API_Auth fill:#d32f2f,stroke:#fff,stroke-width:2px,color:#fff
+    style Auth fill:#d32f2f,stroke:#fff,stroke-width:2px,color:#fff
+    style API_Relatorios fill:#1976d2,stroke:#fff,stroke-width:2px,color:#fff
+    style Relatorios fill:#1976d2,stroke:#fff,stroke-width:2px,color:#fff
 ```
 
 ## Fluxos de Comunicação

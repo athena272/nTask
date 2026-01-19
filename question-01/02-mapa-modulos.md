@@ -23,10 +23,10 @@ graph TD
     Relatorios --> Financeiro
     Relatorios --> Auth
     
-    style Auth fill:#ff9999
-    style Relatorios fill:#99ccff
-    style Protesto fill:#99ff99
-    style Financeiro fill:#ffcc99
+    style Auth fill:#d32f2f,stroke:#fff,stroke-width:2px,color:#fff
+    style Relatorios fill:#1976d2,stroke:#fff,stroke-width:2px,color:#fff
+    style Protesto fill:#388e3c,stroke:#fff,stroke-width:2px,color:#fff
+    style Financeiro fill:#f57c00,stroke:#fff,stroke-width:2px,color:#fff
 ```
 
 ## Legenda das Dependências

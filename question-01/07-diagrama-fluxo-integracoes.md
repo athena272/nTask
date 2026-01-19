@@ -25,11 +25,11 @@ graph LR
     
     Relatorios -->|"Estatísticas Mensais<br/>Envio de Dados<br/>(Unidirecional)"| TJTO
     
-    style Protesto fill:#99ff99
-    style CRA fill:#ffcc99
-    style CENPROT fill:#ffcc99
-    style TJTO fill:#ffff99
-    style Receita fill:#ffff99
+    style Protesto fill:#388e3c,stroke:#fff,stroke-width:2px,color:#fff
+    style CRA fill:#f57c00,stroke:#fff,stroke-width:2px,color:#fff
+    style CENPROT fill:#f57c00,stroke:#fff,stroke-width:2px,color:#fff
+    style TJTO fill:#fbc02d,stroke:#000,stroke-width:2px,color:#000
+    style Receita fill:#fbc02d,stroke:#000,stroke-width:2px,color:#000
 ```
 
 ## Fluxos Detalhados
